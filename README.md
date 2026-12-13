@@ -4,4 +4,4 @@
 Sreenshot2 - скриншот сети\
 Screenshot3 - скриншот подсети\
 Screenshot4 - скриншот вм\
-Screenshot5 - скриншот выполнения команд\
+Screenshot5 - скриншот выполнения команд
